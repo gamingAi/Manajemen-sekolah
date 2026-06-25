@@ -1,0 +1,244 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    background:#f5f7fb;
+}
+
+.navbar{
+    position:fixed;
+    width:100%;
+    top:0;
+    left:0;
+
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+
+    padding:20px 8%;
+    background:rgba(0,0,0,.4);
+    backdrop-filter:blur(10px);
+
+    z-index:999;
+}
+
+.dropdown{
+    position: relative;
+}
+
+.dropdown > a{
+    display:flex;
+    align-items:center;
+    gap:8px;
+}
+
+.dropdown-menu{
+    position:absolute;
+    top:100%;
+    left:0;
+
+    min-width:220px;
+
+    background:white;
+    border-radius:10px;
+
+    box-shadow:0 10px 25px rgba(0,0,0,.15);
+
+    list-style:none;
+
+    opacity:0;
+    visibility:hidden;
+
+    transform:translateY(10px);
+    display: block;
+    transition:.3s;
+}
+
+.dropdown-menu li{
+    margin:0;
+}
+
+.dropdown-menu li a{
+    display:block;
+    padding:12px 18px;
+    color:#333 !important;
+    transition:.3s;
+}
+
+.dropdown-menu li a:hover{
+    background:#f3f4f6;
+    color:#2563eb !important;
+}
+
+.dropdown:hover .dropdown-menu{
+    opacity:1;
+    visibility:visible;
+    transform:translateY(0);
+}
+
+.logo{
+    display:flex;
+    align-items:center;
+    gap:10px;
+}
+
+.logo img{
+    width:45px;
+}
+
+.logo span{
+    color:white;
+    font-weight:600;
+}
+
+.navbar > ul{
+    display:flex;
+    list-style:none;
+}
+
+.navbar ul li{
+    margin-left:30px;
+}
+
+.navbar ul li a{
+    color:white;
+    text-decoration:none;
+}
+
+/* HERO */
+
+.hero{
+    height:70vh;
+    background:url('../assets/sekolah.webp') center/cover;
+    position:relative;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+.overlay{
+    position:absolute;
+    width:100%;
+    height:100%;
+    background:rgba(0,0,0,.6);
+}
+
+.hero-content{
+    position:relative;
+    color:white;
+    text-align:center;
+    z-index:2;
+}
+
+.hero-content h1{
+    font-size:3rem;
+}
+
+/* TENTANG */
+
+.tentang{
+    width:85%;
+    margin:80px auto;
+
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:50px;
+    align-items:center;
+}
+
+.gambar img{
+    width:100%;
+    border-radius:20px;
+}
+
+.deskripsi h2{
+    margin-bottom:20px;
+}
+
+.deskripsi p{
+    margin-bottom:15px;
+    line-height:1.8;
+}
+
+/* SEJARAH */
+
+.sejarah{
+    width:85%;
+    margin:auto;
+    padding:50px 0;
+}
+
+.sejarah h2{
+    margin-bottom:20px;
+}
+
+.sejarah p{
+    line-height:1.8;
+    margin-bottom:15px;
+}
+
+/* INFORMASI */
+
+.informasi{
+    width:85%;
+    margin:50px auto;
+}
+
+.informasi h2{
+    text-align:center;
+    margin-bottom:40px;
+}
+
+.info-grid{
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    gap:20px;
+}
+
+.info-card{
+    background:white;
+    padding:30px;
+    text-align:center;
+    border-radius:15px;
+    box-shadow:0 5px 15px rgba(0,0,0,.08);
+}
+
+/* FASILITAS */
+
+.fasilitas{
+    width:85%;
+    margin:80px auto;
+}
+
+.fasilitas h2{
+    text-align:center;
+    margin-bottom:40px;
+}
+
+.fasilitas-grid{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:20px;
+}
+
+.fasilitas-card{
+    background:white;
+    padding:30px;
+    text-align:center;
+    border-radius:15px;
+    box-shadow:0 5px 15px rgba(0,0,0,.08);
+}
+
+/* FOOTER */
+
+footer{
+    background:#0f172a;
+    color:white;
+    text-align:center;
+    padding:50px;
+}
